@@ -1,0 +1,2 @@
+StarTV'de yayınlanan Siyah İnci dizisinin 18 Ocak 2018 tarihinde yeni bölümü yayınlandı. Sitemizden 720p HD kalitesinde reklamsız olarak indirip, izleyebileceğiniz dizinin diğer bölümlerini de sitemizde bulabilirsiniz. Keyifli izlemeler.
+[siyah inci 16.bölüm indir](http://indir.ninja/diziler/siyah-inci-16-bolum-18-01-2018-720p-hd-indir-izle/)
